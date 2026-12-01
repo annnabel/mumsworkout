@@ -361,14 +361,6 @@ button { font-family: inherit; }
   border-bottom: 1px solid var(--line);
   padding: max(0.7rem, env(safe-area-inset-top)) var(--pad) 0.7rem;
 }
-.flow-header-row {
-  max-width: var(--wrap);
-  margin-inline: auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.8rem;
-}
 .icon-btn {
   flex: none;
   width: var(--tap); height: var(--tap);
@@ -386,11 +378,10 @@ button { font-family: inherit; }
 .icon-btn:hover { background: var(--surface-2); }
 .icon-btn:active { transform: scale(0.94); }
 
-/* "Step 3 of 10" and the bar share their own line under the Home button, so
-   the step count never has to be abbreviated on a 320px phone. */
+/* One row: Home, "Step 3 of 10", then the progress bar filling the rest. */
 .flow-progress {
   max-width: var(--wrap);
-  margin: 0.55rem auto 0;
+  margin: 0 auto;
   display: flex;
   align-items: center;
   gap: 0.7rem;
@@ -398,13 +389,13 @@ button { font-family: inherit; }
 .flow-step-label {
   flex: none;
   font-weight: 700;
-  font-size: 1rem;
+  font-size: 1.05rem;
   white-space: nowrap;
 }
 .flow-step-label .muted { color: var(--ink-soft); font-weight: 600; font-size: 0.9rem; }
 .pbar {
   flex: 1;
-  min-width: 4rem;
+  min-width: 2.5rem;
   height: 12px;
   border-radius: 999px;
   background: var(--surface-2);
@@ -481,11 +472,11 @@ button { font-family: inherit; }
 .media-placeholder small { max-width: 22ch; }
 
 /* Big numbers: sets × reps + effort */
-/* Side by side when both cards can hold a readable line, stacked when they
-   can't, so the effort note never becomes a ribbon of one word per line. */
+/* Stacked, full width: the effort note reads in whole lines instead of a
+   ribbon of two words per line, and "4 sets of 6 reps" sits on one line. */
 .vitals {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  grid-template-columns: 1fr;
   gap: 0.8rem;
   margin-top: 1.3rem;
 }
@@ -511,9 +502,12 @@ button { font-family: inherit; }
 /* Word-y doses ("10 each leg") sit smaller so they wrap tidily and stay
    balanced against the neighbouring effort card. */
 .vital .vbig-dose { font-size: 1.4rem; line-height: 1.2; }
-.vital .vsub { font-size: 0.95rem; color: var(--ink-soft); }
-/* Reps carry as much weight as sets: same size, in the guide blue so the
-   number she's counting to stands out at a glance. */
+.vital .vsub { font-size: 1.05rem; line-height: 1.45; color: var(--ink-soft); margin-top: 0.3rem; }
+/* "4 sets of 6 reps" on one line. Reps carry as much weight as sets, in the
+   guide blue so the number she's counting to stands out at a glance. */
+.vital .vdose { margin-top: 0.15rem; line-height: 1.15; }
+.vital .vdose .vbig { display: inline; margin: 0; }
+.vital .vof { font-size: 1.15rem; font-weight: 600; color: var(--ink-soft); }
 .vital .vreps {
   font-size: 1.9rem;
   font-weight: 800;
@@ -521,7 +515,7 @@ button { font-family: inherit; }
   margin-top: 0.1rem;
   color: var(--primary-strong);
 }
-.vital .vreps span { font-size: 1.1rem; font-weight: 600; color: var(--ink-soft); }
+.vital .vdose-sm .vbig, .vital .vdose-sm .vreps { font-size: 1.5rem; }
 
 /* Effort meter */
 .effort .meter {

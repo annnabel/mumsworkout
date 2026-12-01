@@ -10,7 +10,7 @@ someone who doesn't use technology often, with injury prevention as the priority
 - **A whole-body cardio warm-up** - 5-10 minutes on the cross-trainer, with a demo GIF
   and cues. Each machine is then warmed up on the spot with 1-2 light sets before the
   working sets, which is prompted on every exercise screen.
-- **4 sets of 4-6 reps** on the machines, stopping each set with about 2 reps left. Fewer
+- **4 sets of 6 reps** on the machines, stopping each set with about 2 reps left. Fewer
   reps with a little more weight is what builds bone as well as muscle.
 - **Form demo GIF** for every exercise and warm-up move (exercises from
   [ExerciseDB](https://exercisedb.dev); warm-ups from

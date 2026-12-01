@@ -51,7 +51,7 @@ const CONTENT = {
         slug: "leg-press",
         name: "Leg Press",
         works: "Your legs and hips, the big movement, like standing up from a chair.",
-        sets: "4 sets", reps: "4-6 reps", effort: "moderate", rampUp: true,
+        sets: "4 sets", reps: "6 reps", effort: "moderate", rampUp: true,
         setup: [
           "Set the seat so your knees bend to about a right angle at the bottom, no deeper.",
           "Feet flat on the plate, about shoulder-width apart, placed a little high.",
@@ -73,7 +73,7 @@ const CONTENT = {
         slug: "chest-press",
         name: "Chest Press",
         works: "Chest, shoulders and the backs of your arms, pushing strength.",
-        sets: "4 sets", reps: "4-6 reps", effort: "moderate", rampUp: true,
+        sets: "4 sets", reps: "6 reps", effort: "moderate", rampUp: true,
         setup: [
           "Set the seat height so the handles line up with the middle of your chest.",
           "Sit tall, back flat, shoulders gently drawn back and down.",
@@ -95,7 +95,7 @@ const CONTENT = {
         slug: "seated-row",
         name: "Seated Row",
         works: "Your upper back and posture, helps you stand tall.",
-        sets: "4 sets", reps: "4-6 reps", effort: "moderate", rampUp: true,
+        sets: "4 sets", reps: "6 reps", effort: "moderate", rampUp: true,
         setup: [
           "Sit with your chest resting firmly against the pad, if there is one.",
           "Take hold of the handles at about chest height.",
@@ -117,7 +117,7 @@ const CONTENT = {
         slug: "seated-leg-curl",
         name: "Seated Leg Curl Machine",
         works: "The backs of your thighs, important for steady, stable knees.",
-        sets: "4 sets", reps: "4-6 reps", effort: "moderate", rampUp: true,
+        sets: "4 sets", reps: "6 reps", effort: "moderate", rampUp: true,
         setup: [
           "Sit back with your knees lined up with the machine's pivot point.",
           "Rest the lower pad just above your heels, and lower the thigh pad snugly onto your thighs.",
@@ -139,7 +139,7 @@ const CONTENT = {
         slug: "lat-pulldown",
         name: "Lat Pulldown",
         works: "Your back and arms, pulling strength for everyday reaching.",
-        sets: "4 sets", reps: "4-6 reps", effort: "moderate", rampUp: true,
+        sets: "4 sets", reps: "6 reps", effort: "moderate", rampUp: true,
         setup: [
           "Tuck the thigh pad down snugly before you sit.",
           "Take the bar a little wider than shoulder-width, palms facing away.",
@@ -161,7 +161,7 @@ const CONTENT = {
         slug: "machine-shoulder-press",
         name: "Machine Shoulder Press",
         works: "Shoulders and arms, for reaching up to shelves.",
-        sets: "4 sets", reps: "4-6 reps", effort: "easy", rampUp: true,
+        sets: "4 sets", reps: "6 reps", effort: "easy", rampUp: true,
         setup: [
           "Set the seat so the handles start level with your shoulders.",
           "Keep your back flat against the pad the whole time.",
@@ -476,7 +476,7 @@ const UI = {
     planTapAny: "Tap any exercise to see how to do it.",
     planCooldown: "Cool-down",
     planStronger: "Getting stronger over time",
-    planStrongerP1: "Every machine is <strong>4 sets of 4 to 6 reps</strong>. Fewer reps with a bit more weight is what builds bone as well as muscle, which is the whole point of this program.",
+    planStrongerP1: "Every machine is <strong>4 sets of 6 reps</strong>. Fewer reps with a bit more weight is what builds bone as well as muscle, which is the whole point of this program.",
     planStrongerP1b: "Only add a little weight when you can finish every set with good form, and it still feels like you had about 2 reps left in you. Most beginners guess low here, so if you get to the end of a set and could clearly have done 5 or 6 more, that's your sign to go up.",
     planStrongerP2: "Go up in <strong>small steps</strong> (the smallest the machine allows). If your form gets messy during a set, that's your stopping point, never push through it.",
     planExtras: `<b>Two optional extras (ask first)</b>Once you've done the basic plan well for a couple of months, a slightly heavier block on the leg and chest press, and some gentle heel-drops for bone strength, can be added. These specifically need a doctor or physio's OK if there's any bone or joint concern, so please check before adding them.`,
@@ -801,10 +801,8 @@ function stepChrome(index, total, inner) {
   const pct = Math.round(((index + 1) / total) * 100);
   return `
   <div class="flow-header">
-    <div class="flow-header-row">
-      <button class="home-btn" data-go="home">${icon.home}<span>${T().home}</span></button>
-    </div>
     <div class="flow-progress">
+      <button class="home-btn" data-go="home">${icon.home}<span>${T().home}</span></button>
       <span class="flow-step-label">${T().stepXofY(index + 1, total)}</span>
       <div class="pbar" role="progressbar" aria-valuemin="1" aria-valuemax="${total}"
            aria-valuenow="${index + 1}" aria-label="${T().stepXofY(index + 1, total)}">
@@ -1014,8 +1012,7 @@ function exerciseStep(ex, exIndex) {
     <div class="vitals">
       <div class="vital">
         <div class="vlabel">${T().doLabel}</div>
-        <div class="vbig">${ex.sets}</div>
-        <div class="vreps"><span>of</span> ${ex.reps}</div>
+        <div class="vdose"><span class="vbig">${ex.sets}</span> <span class="vof">of</span> <span class="vreps">${ex.reps}</span></div>
       </div>
       <div class="vital effort">
         <div class="vlabel">${T().howHardLabel}</div>
@@ -1085,7 +1082,7 @@ function planAccItem(ex, num) {
   const eff = effortBars(ex.effort);
   const doseVital = ex.dose
     ? `<div class="vital"><div class="vlabel">${T().warmupAim}</div><div class="vbig vbig-dose">${ex.dose}</div></div>`
-    : `<div class="vital"><div class="vlabel">${T().doLabel}</div><div class="vbig" style="font-size:1.5rem">${ex.sets}</div><div class="vreps" style="font-size:1.5rem"><span>of</span> ${ex.reps}</div></div>`;
+    : `<div class="vital"><div class="vlabel">${T().doLabel}</div><div class="vdose vdose-sm"><span class="vbig">${ex.sets}</span> <span class="vof">of</span> <span class="vreps">${ex.reps}</span></div></div>`;
   const sub = ex.focus || ex.works;
   const open = uiState.accOpen.has(ex.slug);
   return `
