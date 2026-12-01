@@ -10,7 +10,7 @@ someone who doesn't use technology often, with injury prevention as the priority
 - **A whole-body cardio warm-up** - 5-10 minutes on the cross-trainer, with a demo GIF
   and cues. Each machine is then warmed up on the spot with 1-2 light sets before the
   working sets, which is prompted on every exercise screen.
-- **4 sets of 4-6 reps** on the machines, stopping each set with about 2 reps left. Fewer
+- **4 sets of 6 reps** on the machines, stopping each set with about 2 reps left. Fewer
   reps with a little more weight is what builds bone as well as muscle.
 - **Form demo GIF** for every exercise and warm-up move (exercises from
   [ExerciseDB](https://exercisedb.dev); warm-ups from
@@ -25,9 +25,6 @@ someone who doesn't use technology often, with injury prevention as the priority
 - **Staying safe** page - when to stop and see a professional.
 - **The full plan** - all exercises, warm-up/cool-down, two at-home moves for the days
   between sessions, and how to progress.
-- **English or Vietnamese**, switchable from every screen - mid-workout too, without
-  losing your place. Remembered between visits, and a Vietnamese-set phone opens in
-  Vietnamese by itself.
 - **Works with no signal.** After the first visit the whole app, including every demo
   GIF, is stored on the phone, so a gym basement with no bars changes nothing.
 - Remembers when today's session is done, and offers to resume an interrupted workout
@@ -52,7 +49,7 @@ friendly placeholder telling you which name to use.
 ## Files
 - `index.html` - page shell
 - `styles.css` - the design system (large type, high contrast, calm palette)
-- `app.js` - all content (the program, in both languages) + the screen-to-screen logic
+- `app.js` - all content (the program) + the screen-to-screen logic
 - `sw.js` - service worker; keeps the app and its GIFs working offline
 - `assets/exercises/` - the form demo GIFs
 - `assets/fonts/` - the two self-hosted typefaces (see

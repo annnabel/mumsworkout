@@ -9,7 +9,7 @@
    Bump CACHE on any release so the old one is cleared out.
    ============================================================ */
 
-const CACHE = "mums-workout-v2";
+const CACHE = "mums-workout-v6";
 
 // The app itself. Small enough to fetch on install, and the reason she can
 // open the app at all with no signal.
@@ -20,9 +20,6 @@ const SHELL = [
   "app.js",
   "assets/fonts/figtree-latin.woff2",
   "assets/fonts/figtree-latin-ext.woff2",
-  "assets/fonts/mulish-latin.woff2",
-  "assets/fonts/mulish-latin-ext.woff2",
-  "assets/fonts/mulish-vietnamese.woff2",
 ];
 
 // Cache one URL at a time: a single missing file must not fail the whole install.
