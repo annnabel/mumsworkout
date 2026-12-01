@@ -164,26 +164,26 @@ const CONTENT = {
         breath: "Breathe out as you pull in, in as you return.",
       },
       {
-        slug: "prone-leg-curl",
-        name: "Prone Leg Curl Machine",
+        slug: "seated-leg-curl",
+        name: "Seated Leg Curl Machine",
         works: "The backs of your thighs, important for steady, stable knees.",
         sets: "4 sets", reps: "4-6 reps", effort: "moderate", rampUp: true,
         setup: [
-          "Lie face down with your knees just past the edge of the pad.",
-          "Rest the ankle pad just above your heels.",
-          "Hold the handles and keep your hips pressed into the pad.",
+          "Sit back with your knees lined up with the machine's pivot point.",
+          "Rest the lower pad just above your heels, and lower the thigh pad snugly onto your thighs.",
+          "Hold the handles and keep your back against the seat.",
         ],
         doThis: [
-          "Breathe out and curl your heels up towards your bottom.",
+          "Breathe out and pull your heels down and back, under the seat.",
           "Move smoothly through the whole range.",
-          "Lower slowly, don't let the weight drop.",
+          "Let your legs come back up slowly, don't let the weight pull them.",
         ],
         avoid: [
-          "Lifting your hips off the pad to help.",
-          "Letting the weight slam down at the end.",
-          "Arching your lower back as you curl.",
+          "Lifting your hips off the seat to help.",
+          "Letting the weight slam back up at the end.",
+          "Leaning forward or pulling on the handles to help.",
         ],
-        breath: "Breathe out as you curl, in as you lower.",
+        breath: "Breathe out as you curl, in as your legs come back up.",
       },
       {
         slug: "lat-pulldown",
@@ -546,26 +546,26 @@ const CONTENT = {
         breath: "Thở ra khi kéo vào, hít vào khi đưa về.",
       },
       {
-        slug: "prone-leg-curl",
-        name: "Máy Gập Chân Nằm Sấp",
+        slug: "seated-leg-curl",
+        name: "Máy Gập Chân Ngồi",
         works: "Mặt sau đùi, quan trọng cho đầu gối vững và ổn định.",
         sets: "4 hiệp", reps: "4-6 lần", effort: "moderate", rampUp: true,
         setup: [
-          "Nằm sấp với đầu gối hơi vượt qua mép đệm.",
-          "Đặt đệm mắt cá ngay trên gót chân.",
-          "Nắm tay cầm và ép hông xuống đệm.",
+          "Ngồi tựa lưng, đầu gối thẳng hàng với trục xoay của máy.",
+          "Đặt đệm dưới ngay trên gót chân, hạ đệm đùi xuống ôm sát đùi.",
+          "Nắm tay cầm và giữ lưng áp vào ghế.",
         ],
         doThis: [
-          "Thở ra và gập gót chân lên về phía mông.",
+          "Thở ra và kéo gót chân xuống, về phía dưới ghế.",
           "Chuyển động mượt mà qua toàn bộ biên độ.",
-          "Hạ xuống chậm rãi, đừng để tạ rơi.",
+          "Đưa chân lên lại chậm rãi, đừng để tạ kéo chân lên.",
         ],
         avoid: [
-          "Nhấc hông khỏi đệm để hỗ trợ.",
-          "Để tạ đập mạnh xuống ở cuối động tác.",
-          "Ưỡn lưng dưới khi gập.",
+          "Nhấc hông khỏi ghế để hỗ trợ.",
+          "Để tạ bật mạnh lên ở cuối động tác.",
+          "Chồm người tới trước hoặc kéo tay cầm để hỗ trợ.",
         ],
-        breath: "Thở ra khi gập, hít vào khi hạ xuống.",
+        breath: "Thở ra khi gập, hít vào khi đưa chân lên lại.",
       },
       {
         slug: "lat-pulldown",
@@ -1126,8 +1126,10 @@ function buildSteps() {
 // other GIF on a scrolling page waits until she reaches it, so a page of five
 // demos doesn't pull ~1.5 MB down a gym connection at once.
 function mediaHTML(ex, { eager = false } = {}) {
-  // Warm-up & cool-down GIFs come from ExerciseGymGifsDB; strength from ExerciseDB.
-  const gym = ex.slug.startsWith("warmup-") || ex.slug.startsWith("cooldown-");
+  // Warm-up, cool-down and seated leg curl GIFs come from ExerciseGymGifsDB;
+  // the other strength moves from ExerciseDB.
+  const gym = ex.slug.startsWith("warmup-") || ex.slug.startsWith("cooldown-")
+    || ex.slug === "seated-leg-curl";
   const credit = gym ? "ExerciseGymGifsDB" : "ExerciseDB";
   return `
     <figure class="media" data-slug="${ex.slug}">

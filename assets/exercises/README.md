@@ -37,15 +37,15 @@ work for the days between gym sessions, so they keep their `warmup-` file names.
 | `leg-press.gif`      | Leg Press              |
 | `chest-press.gif`    | Chest Press            |
 | `seated-row.gif`     | Seated Row             |
-| `prone-leg-curl.gif` | Prone Leg Curl Machine |
+| `seated-leg-curl.gif` | Seated Leg Curl Machine |
 | `lat-pulldown.gif`   | Lat Pulldown           |
 | `machine-shoulder-press.gif` | Machine Shoulder Press |
 | `dead-bug.gif`       | Dead Bug (core)        |
 | `single-leg-calf-raise.gif` | Single Calf Raise |
 
 ## Where these came from
-- The **exercise** GIFs are from **ExerciseDB** (https://exercisedb.dev).
-- The **warm-up** and **cool-down** GIFs are from **ExerciseGymGifsDB**
+- The other **exercise** GIFs are from **ExerciseDB** (https://exercisedb.dev).
+- The **warm-up** and **cool-down** GIFs, and `seated-leg-curl.gif`, are from **ExerciseGymGifsDB**
   (https://github.com/JahelCuadrado/ExerciseGymGifsDB), a free, static
   collection of exercise GIFs served over a CDN. Using one source keeps the
   warm-up and cool-down demos visually uniform.
