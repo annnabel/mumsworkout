@@ -26,7 +26,7 @@ const rawIcon = {
   shield: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>`,
   gauge: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 13l4-3"/><path d="M4.5 17a8 8 0 1 1 15 0"/></svg>`,
   alert: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v4M12 17h.01"/><path d="M10.3 4l-8 14a2 2 0 0 0 1.7 3h16a2 2 0 0 0 1.7-3l-8-14a2 2 0 0 0-3.4 0z"/></svg>`,
-  home: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg>`,
+  home: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/></svg>`,
   dot: `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="4"/></svg>`,
 };
 const icon = Object.fromEntries(
@@ -457,7 +457,6 @@ const UI = {
     rampUpTitle: "Warm up this machine first",
     rampUpText: "Do 1-2 easy sets at a light weight before your working sets, to groove the movement and get the joint ready.",
     doLabel: "Do",
-    ofReps: (reps) => `of ${reps}`,
     howHardLabel: "How hard",
     setUp: "Set up",
     doThisHead: "Do this",
@@ -1016,7 +1015,7 @@ function exerciseStep(ex, exIndex) {
       <div class="vital">
         <div class="vlabel">${T().doLabel}</div>
         <div class="vbig">${ex.sets}</div>
-        <div class="vsub">${T().ofReps(ex.reps)}</div>
+        <div class="vreps"><span>of</span> ${ex.reps}</div>
       </div>
       <div class="vital effort">
         <div class="vlabel">${T().howHardLabel}</div>
@@ -1086,7 +1085,7 @@ function planAccItem(ex, num) {
   const eff = effortBars(ex.effort);
   const doseVital = ex.dose
     ? `<div class="vital"><div class="vlabel">${T().warmupAim}</div><div class="vbig vbig-dose">${ex.dose}</div></div>`
-    : `<div class="vital"><div class="vlabel">${T().doLabel}</div><div class="vbig" style="font-size:1.5rem">${ex.sets}</div><div class="vsub">${T().ofReps(ex.reps)}</div></div>`;
+    : `<div class="vital"><div class="vlabel">${T().doLabel}</div><div class="vbig" style="font-size:1.5rem">${ex.sets}</div><div class="vreps" style="font-size:1.5rem"><span>of</span> ${ex.reps}</div></div>`;
   const sub = ex.focus || ex.works;
   const open = uiState.accOpen.has(ex.slug);
   return `

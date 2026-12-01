@@ -151,11 +151,11 @@ button { font-family: inherit; }
   flex: none;
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  min-height: var(--tap);
-  padding: 0.5rem 1rem;
+  gap: 0.35rem;
+  min-height: 2.5rem;
+  padding: 0.3rem 0.8rem;
   font: inherit;
-  font-size: 1rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: var(--primary-strong);
   background: var(--primary-wash);
@@ -482,8 +482,7 @@ button { font-family: inherit; }
 
 /* Big numbers: sets × reps + effort */
 /* Side by side when both cards can hold a readable line, stacked when they
-   can't. Vietnamese runs longer than English, and two 130px columns turn the
-   effort note into a ribbon of one or two words per line. */
+   can't, so the effort note never becomes a ribbon of one word per line. */
 .vitals {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
@@ -513,6 +512,16 @@ button { font-family: inherit; }
    balanced against the neighbouring effort card. */
 .vital .vbig-dose { font-size: 1.4rem; line-height: 1.2; }
 .vital .vsub { font-size: 0.95rem; color: var(--ink-soft); }
+/* Reps carry as much weight as sets: same size, in the guide blue so the
+   number she's counting to stands out at a glance. */
+.vital .vreps {
+  font-size: 1.9rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-top: 0.1rem;
+  color: var(--primary-strong);
+}
+.vital .vreps span { font-size: 1.1rem; font-weight: 600; color: var(--ink-soft); }
 
 /* Effort meter */
 .effort .meter {
