@@ -25,9 +25,6 @@ someone who doesn't use technology often, with injury prevention as the priority
 - **Staying safe** page - when to stop and see a professional.
 - **The full plan** - all exercises, warm-up/cool-down, two at-home moves for the days
   between sessions, and how to progress.
-- **English or Vietnamese**, switchable from every screen - mid-workout too, without
-  losing your place. Remembered between visits, and a Vietnamese-set phone opens in
-  Vietnamese by itself.
 - **Works with no signal.** After the first visit the whole app, including every demo
   GIF, is stored on the phone, so a gym basement with no bars changes nothing.
 - Remembers when today's session is done, and offers to resume an interrupted workout
@@ -52,7 +49,7 @@ friendly placeholder telling you which name to use.
 ## Files
 - `index.html` - page shell
 - `styles.css` - the design system (large type, high contrast, calm palette)
-- `app.js` - all content (the program, in both languages) + the screen-to-screen logic
+- `app.js` - all content (the program) + the screen-to-screen logic
 - `sw.js` - service worker; keeps the app and its GIFs working offline
 - `assets/exercises/` - the form demo GIFs
 - `assets/fonts/` - the two self-hosted typefaces (see
