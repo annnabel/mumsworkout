@@ -51,7 +51,7 @@ const CONTENT = {
         slug: "leg-press",
         name: "Leg Press",
         works: "Your legs and hips, the big movement, like standing up from a chair.",
-        sets: "4 sets", reps: "6 reps", effort: "moderate", rampUp: true,
+        sets: "2 sets", reps: "6 reps", effort: "moderate", rampUp: true,
         setup: [
           "Set the seat so your knees bend to about a right angle at the bottom, no deeper.",
           "Feet flat on the plate, about shoulder-width apart, placed a little high.",
@@ -73,7 +73,7 @@ const CONTENT = {
         slug: "chest-press",
         name: "Chest Press",
         works: "Chest, shoulders and the backs of your arms, pushing strength.",
-        sets: "4 sets", reps: "6 reps", effort: "moderate", rampUp: true,
+        sets: "2 sets", reps: "6 reps", effort: "moderate", rampUp: true,
         setup: [
           "Set the seat height so the handles line up with the middle of your chest.",
           "Sit tall, back flat, shoulders gently drawn back and down.",
@@ -95,7 +95,7 @@ const CONTENT = {
         slug: "seated-row",
         name: "Seated Row",
         works: "Your upper back and posture, helps you stand tall.",
-        sets: "4 sets", reps: "6 reps", effort: "moderate", rampUp: true,
+        sets: "2 sets", reps: "6 reps", effort: "moderate", rampUp: true,
         setup: [
           "Sit with your chest resting firmly against the pad, if there is one.",
           "Take hold of the handles at about chest height.",
@@ -117,7 +117,7 @@ const CONTENT = {
         slug: "seated-leg-curl",
         name: "Seated Leg Curl Machine",
         works: "The backs of your thighs, important for steady, stable knees.",
-        sets: "4 sets", reps: "6 reps", effort: "moderate", rampUp: true,
+        sets: "2 sets", reps: "6 reps", effort: "moderate", rampUp: true,
         setup: [
           "Sit back with your knees lined up with the machine's pivot point.",
           "Rest the lower pad just above your heels, and lower the thigh pad snugly onto your thighs.",
@@ -139,7 +139,7 @@ const CONTENT = {
         slug: "lat-pulldown",
         name: "Lat Pulldown",
         works: "Your back and arms, pulling strength for everyday reaching.",
-        sets: "4 sets", reps: "6 reps", effort: "moderate", rampUp: true,
+        sets: "2 sets", reps: "6 reps", effort: "moderate", rampUp: true,
         setup: [
           "Tuck the thigh pad down snugly before you sit.",
           "Take the bar a little wider than shoulder-width, palms facing away.",
@@ -161,7 +161,7 @@ const CONTENT = {
         slug: "machine-shoulder-press",
         name: "Machine Shoulder Press",
         works: "Shoulders and arms, for reaching up to shelves.",
-        sets: "4 sets", reps: "6 reps", effort: "easy", rampUp: true,
+        sets: "2 sets", reps: "6 reps", effort: "easy", rampUp: true,
         setup: [
           "Set the seat so the handles start level with your shoulders.",
           "Keep your back flat against the pad the whole time.",
@@ -231,22 +231,22 @@ const CONTENT = {
     // body is all the pre-gym warm-up she needs. The old mobility moves were
     // dropped from here; the bridge and supported squat moved to HOME_MOVES,
     // where they're genuinely useful between sessions. Each machine then gets
-    // its own warm-up: 1-2 light sets before the working sets.
+    // its own warm-up: 1 light set before the 2 working sets.
     // GIF (ExerciseGymGifsDB) in assets/exercises/.
     WARMUP_EXERCISES: [
       {
         slug: "warmup-cardio",
         name: "Whole-Body Cardio",
         focus: "Warm the heart & whole body",
-        works: "Five to ten easy minutes to wake up your whole body and warm your joints so everything moves more freely. This is your whole warm-up, and it looks after your heart before the lifting begins.",
-        dose: "5-10 minutes", effort: "gentle",
+        works: "Five easy minutes to wake up your whole body and warm your joints so everything moves more freely. This is your whole warm-up, and it looks after your heart before the lifting begins.",
+        dose: "5 minutes", effort: "gentle",
         setup: [
           "The cross-trainer is the best choice, it warms your arms, legs and hips all at once.",
           "If it's taken, a brisk incline walk on the treadmill does the job just as well.",
           "Start slowly and build up to a gentle, steady pace.",
         ],
         doThis: [
-          "Give it the full 5 to 10 minutes, there's no rush.",
+          "Give it the full 5 minutes, and a little longer if you still feel stiff or cold.",
           "Let your breathing rise a little, warm and working, never puffed out.",
           "Keep it easy enough that you could still hold a conversation.",
         ],
@@ -317,15 +317,15 @@ const CONTENT = {
     },
     WARMUP: {
       title: "Warm-Up First",
-      kicker: "5-10 minutes",
+      kicker: "5 minutes",
       intro: "One easy cardio piece is all you need. It warms your heart, your muscles and every joint the workout will use. Don't skip it. Warm joints move better and stay healthy for years.",
       overviewTitle: "Today's warm-up",
-      tip: "<b>Then warm up each machine as you get to it.</b> Do 1-2 easy sets at a light weight before your working sets. That's the best warm-up there is for the exercise you're about to do.",
+      tip: "<b>Then warm up each machine as you get to it.</b> Do 1 easy set at a light weight, then your 2 proper sets. That's the best warm-up there is for the exercise you're about to do.",
     },
     COOLDOWN: {
       title: "Cool-Down",
-      kicker: "10-15 minutes",
-      intro: "Lovely work. Start with another easy stretch of cardio, that's the part that really does the job. The stretches after it feel good and are well worth doing while your muscles are still warm. Then your balance practice.",
+      kicker: "About 10 minutes",
+      intro: "Lovely work. Start with 5 easy minutes of cardio, then a few stretches, then your balance practice. <strong>Short on time?</strong> Pick just the two stretches that feel best, but always do the cardio and the balance.",
       overviewTitle: "Ease down",
       // The main event: a second easy cardio block. Reuses the warm-up demo
       // (same movement, same GIF, already cached).
@@ -333,7 +333,7 @@ const CONTENT = {
         slug: "warmup-cardio",
         name: "Easy Cardio",
         focus: "Bring the body back down",
-        hold: "5-10 minutes",
+        hold: "5 minutes",
         works: "The best way to cool down. It brings your heart rate down gently, keeps the blood moving through the muscles you've just worked, and leaves you feeling loose rather than stiff tomorrow.",
         cues: [
           "Back on the cross-trainer, the bike, or a walk on the treadmill.",
@@ -409,8 +409,8 @@ const CONTENT = {
       balance: {
         name: "Single-Leg Balance Hold",
         focus: "Balance training",
-        hold: "3 × 30 sec each side",
-        text: "Stand on one leg and hold for 30 seconds, three times on each side. Hold a rail at first, then just a fingertip, then nothing. This is your balance training, and it's what keeps you on your feet for years.",
+        hold: "2 × 30 sec each side",
+        text: "Stand on one leg and hold for 30 seconds, twice on each side. Hold a rail at first, then just a fingertip, then nothing. This is your balance training, and it's what keeps you on your feet for years.",
         harder: "<b>Make it harder as you get steadier.</b> First build each hold up to a full 60 seconds. After that, try turning your head slowly side to side while you balance, or closing your eyes. Always have a rail within reach.",
       },
       recover: {
@@ -433,7 +433,7 @@ const UI = {
     todaysWorkout: "Today's workout",
     workoutName: "Full-Body Strength",
     exercisesCount: (n) => `${n} exercises`,
-    aboutMinutes: "About 80 minutes",
+    aboutMinutes: "About 50 minutes",
     doneToday: "You've done this today, lovely!",
     startWorkout: "Start Workout",
     doItAgain: "Do it again",
@@ -455,7 +455,7 @@ const UI = {
     exerciseXofY: (i, n) => `Exercise ${i} of ${n}`,
     warmupAim: "Aim for",
     rampUpTitle: "Warm up this machine first",
-    rampUpText: "Do 1-2 easy sets at a light weight before your working sets, to groove the movement and get the joint ready.",
+    rampUpText: "Do 1 easy set at a light weight before your 2 proper sets, to groove the movement and get the joint ready.",
     doLabel: "Do",
     howHardLabel: "How hard",
     setUp: "Set up",
@@ -467,7 +467,7 @@ const UI = {
     backToStart: "Back to start",
 
     planTitle: "The Full Plan",
-    planIntro: "The same 8 exercises, <strong>3 days a week</strong>, for example Monday, Wednesday and Friday, with a rest day in between. Each session now takes about 80 minutes, longer than it used to, because of the extra sets.",
+    planIntro: "The same 8 exercises, <strong>3 days a week</strong>, for example Monday, Wednesday and Friday, with a rest day in between. Each session takes about 50 minutes. It's short on purpose: turning up every week matters far more than doing extra sets.",
     planBefore: `<b style="display:inline; margin-left:0.4rem">Before you begin</b><br/>If you've never had a bone-density (DEXA) scan, or you have any joint replacement, disc problem, osteopenia or osteoporosis, please get the all-clear from your doctor first.`,
     planWarmup: "Warm-up",
     planHome: "Between gym sessions, at home",
@@ -476,8 +476,8 @@ const UI = {
     planTapAny: "Tap any exercise to see how to do it.",
     planCooldown: "Cool-down",
     planStronger: "Getting stronger over time",
-    planStrongerP1: "Every machine is <strong>4 sets of 6 reps</strong>. Fewer reps with a bit more weight is what builds bone as well as muscle, which is the whole point of this program.",
-    planStrongerP1b: "Only add a little weight when you can finish every set with good form, and it still feels like you had about 2 reps left in you. Most beginners guess low here, so if you get to the end of a set and could clearly have done 5 or 6 more, that's your sign to go up.",
+    planStrongerP1: "Every machine is <strong>1 light set, then 2 proper sets of 6 reps</strong>. Two good sets are plenty to get stronger, as long as the weight is challenging. That's what builds muscle and looks after your bones.",
+    planStrongerP1b: "Only add a little weight when you can finish both sets with good form, and it still feels like you had about 2 reps left in you. Most beginners guess low here, so if you get to the end of a set and could clearly have done 5 or 6 more, that's your sign to go up.",
     planStrongerP2: "Go up in <strong>small steps</strong> (the smallest the machine allows). If your form gets messy during a set, that's your stopping point, never push through it.",
     planExtras: `<b>Two optional extras (ask first)</b>Once you've done the basic plan well for a couple of months, a slightly heavier block on the leg and chest press, and some gentle heel-drops for bone strength, can be added. These specifically need a doctor or physio's OK if there's any bone or joint concern, so please check before adding them.`,
 
@@ -1042,7 +1042,7 @@ function exerciseStep(ex, exIndex) {
     ${ex.note ? `<div class="callout info" style="margin-top:1rem">${ex.note}</div>` : ``}`;
 }
 
-// The machines each get their own warm-up: 1-2 light sets before the working
+// The machines each get their own warm-up: 1 light set before the 2 working
 // sets. Bodyweight moves (dead bug, calf raise) carry no `rampUp` flag and
 // show nothing.
 function rampUpCallout(ex) {
