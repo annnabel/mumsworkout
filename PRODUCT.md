@@ -27,6 +27,8 @@ Program: "Machine-Based Strength Program: Longevity & Joint Health for Women 50+
 
 Revised August 2026 on a physiotherapist's review: warm-up cut to a single whole-body cardio block (the mobility moves moved to optional at-home work), machines moved from 2×10-12 to 4×4-6 at ~2 reps in reserve, per-machine ramp-up sets added, cool-down led by a second cardio block, balance dosage raised to 3×30s building to 3×60s, and pre-workout carbohydrate guidance added.
 
+Shortened December 2026 at the daughter's request, because a long, repetitive session won't be stuck to: machines cut from 4 to 2 working sets (still 6 reps at ~2 in reserve, so the weight doesn't change), ramp-up fixed at 1 light set, warm-up and cool-down cardio set to 5 minutes each, balance to 2×30s, and the stretches made pick-two when time is short. About 50 minutes instead of 80. This deliberately departs from the August physio dosage above.
+
 ## Tech
 Static site: plain HTML + CSS + vanilla JS, no build step. Deployable to any static host. GIFs live in `assets/exercises/<slug>.gif`; a missing file shows a labelled placeholder telling the maintainer exactly which filename to add.
 
