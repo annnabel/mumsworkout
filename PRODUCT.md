@@ -29,6 +29,8 @@ Revised August 2026 on a physiotherapist's review: warm-up cut to a single whole
 
 Shortened December 2026 at the daughter's request, because a long, repetitive session won't be stuck to: machines cut from 4 to 2 working sets (still 6 reps at ~2 in reserve, so the weight doesn't change), ramp-up fixed at 1 light set, warm-up and cool-down cardio set to 5 minutes each, balance to 2×30s, and the stretches made pick-two when time is short. About 50 minutes instead of 80. This deliberately departs from the August physio dosage above.
 
+Adjusted later in December 2026, not yet reviewed by the physiotherapist: reps are a range so there's a clear cue to add weight (6-8 on most machines; reach 8 on both sets, add the smallest weight, return to 6), shoulder press is a lighter 8-10, leg press has an optional 3rd set after 4-6 good weeks, and walking on days off builds towards 150 minutes a week.
+
 ## Tech
 Static site: plain HTML + CSS + vanilla JS, no build step. Deployable to any static host. GIFs live in `assets/exercises/<slug>.gif`; a missing file shows a labelled placeholder telling the maintainer exactly which filename to add.
 

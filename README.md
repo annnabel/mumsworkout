@@ -10,7 +10,9 @@ someone who doesn't use technology often, with injury prevention as the priority
 - **A whole-body cardio warm-up** - 5 minutes on the cross-trainer, with a demo GIF
   and cues. Each machine is then warmed up on the spot with 1 light set before the
   working sets, which is prompted on every exercise screen.
-- **2 sets of 6 reps** on the machines, stopping each set with about 2 reps left. The
+- **2 sets of 6-8 reps** on the machines (a lighter 8-10 on the shoulder press), stopping
+  with about 2 reps left. Reaching the top number on both sets is the cue to add weight,
+  and the leg press has an optional 3rd set after 4-6 weeks. The
   weight stays challenging; the sets are few so the session is about 50 minutes and she
   sticks with it.
 - **Form demo GIF** for every exercise and warm-up move (exercises from
@@ -24,7 +26,7 @@ someone who doesn't use technology often, with injury prevention as the priority
 - **Eat-before-you-lift reminder** - carbohydrate 30-45 minutes ahead, so she doesn't go
   in hungry and end up weak or dizzy.
 - **Staying safe** page - when to stop and see a professional.
-- **The full plan** - all exercises, warm-up/cool-down, two at-home moves for the days
+- **The full plan** - all exercises, warm-up/cool-down, walking and two at-home moves for the days
   between sessions, and how to progress.
 - **Works with no signal.** After the first visit the whole app, including every demo
   GIF, is stored on the phone, so a gym basement with no bars changes nothing.
