@@ -51,7 +51,7 @@ const CONTENT = {
         slug: "leg-press",
         name: "Leg Press",
         works: "Your legs and hips, the big movement, like standing up from a chair.",
-        sets: "2 sets", reps: "6 reps", effort: "moderate", rampUp: true,
+        sets: "2 sets", reps: "6-8 reps", effort: "moderate", rampUp: true, repGoal: 8, repStart: 6,
         setup: [
           "Set the seat so your knees bend to about a right angle at the bottom, no deeper.",
           "Feet flat on the plate, about shoulder-width apart, placed a little high.",
@@ -68,12 +68,13 @@ const CONTENT = {
           "Snapping your knees straight and locking them hard at the top.",
         ],
         breath: "Breathe out on the push, in as you lower.",
+        note: "<b>Optional 3rd set</b> After 4 to 6 good weeks, you can add one more set here if you feel fresh. Skip it any day you're tired or short on time.",
       },
       {
         slug: "chest-press",
         name: "Chest Press",
         works: "Chest, shoulders and the backs of your arms, pushing strength.",
-        sets: "2 sets", reps: "6 reps", effort: "moderate", rampUp: true,
+        sets: "2 sets", reps: "6-8 reps", effort: "moderate", rampUp: true, repGoal: 8, repStart: 6,
         setup: [
           "Set the seat height so the handles line up with the middle of your chest.",
           "Sit tall, back flat, shoulders gently drawn back and down.",
@@ -95,7 +96,7 @@ const CONTENT = {
         slug: "seated-row",
         name: "Seated Row",
         works: "Your upper back and posture, helps you stand tall.",
-        sets: "2 sets", reps: "6 reps", effort: "moderate", rampUp: true,
+        sets: "2 sets", reps: "6-8 reps", effort: "moderate", rampUp: true, repGoal: 8, repStart: 6,
         setup: [
           "Sit with your chest resting firmly against the pad, if there is one.",
           "Take hold of the handles at about chest height.",
@@ -117,7 +118,7 @@ const CONTENT = {
         slug: "seated-leg-curl",
         name: "Seated Leg Curl Machine",
         works: "The backs of your thighs, important for steady, stable knees.",
-        sets: "2 sets", reps: "6 reps", effort: "moderate", rampUp: true,
+        sets: "2 sets", reps: "6-8 reps", effort: "moderate", rampUp: true, repGoal: 8, repStart: 6,
         setup: [
           "Sit back with your knees lined up with the machine's pivot point.",
           "Rest the lower pad just above your heels, and lower the thigh pad snugly onto your thighs.",
@@ -139,7 +140,7 @@ const CONTENT = {
         slug: "lat-pulldown",
         name: "Lat Pulldown",
         works: "Your back and arms, pulling strength for everyday reaching.",
-        sets: "2 sets", reps: "6 reps", effort: "moderate", rampUp: true,
+        sets: "2 sets", reps: "6-8 reps", effort: "moderate", rampUp: true, repGoal: 8, repStart: 6,
         setup: [
           "Tuck the thigh pad down snugly before you sit.",
           "Take the bar a little wider than shoulder-width, palms facing away.",
@@ -161,7 +162,7 @@ const CONTENT = {
         slug: "machine-shoulder-press",
         name: "Machine Shoulder Press",
         works: "Shoulders and arms, for reaching up to shelves.",
-        sets: "2 sets", reps: "6 reps", effort: "easy", rampUp: true,
+        sets: "2 sets", reps: "8-10 reps", effort: "easy", rampUp: true, repGoal: 10, repStart: 8,
         setup: [
           "Set the seat so the handles start level with your shoulders.",
           "Keep your back flat against the pad the whole time.",
@@ -178,6 +179,7 @@ const CONTENT = {
           "Adding weight too quickly, this joint is easily aggravated.",
         ],
         breath: "Breathe out as you press up, in as you lower.",
+        note: "<b>Go lighter here</b> Use a lighter weight than you would for 6 reps. More reps with less weight is kinder to your shoulders.",
       },
       {
         slug: "dead-bug",
@@ -456,6 +458,8 @@ const UI = {
     warmupAim: "Aim for",
     rampUpTitle: "Warm up this machine first",
     rampUpText: "Do 1 easy set at a light weight before your 2 proper sets, to groove the movement and get the joint ready.",
+    progressTitle: "When to add weight",
+    progressText: (goal, start) => `When you can do ${goal} reps on both sets with good form, add the smallest weight next time and go back to ${start} reps.`,
     doLabel: "Do",
     howHardLabel: "How hard",
     setUp: "Set up",
@@ -463,7 +467,7 @@ const UI = {
     avoidHead: "Avoid",
     markDone: "Mark as done",
     allDone: "All done!",
-    doneText: "Wonderful work. Every session keeps you stronger and steadier. See you next time.",
+    doneText: "Wonderful work. Every session keeps you stronger and steadier. On your days off, try to get out for a walk. See you next time.",
     backToStart: "Back to start",
 
     planTitle: "The Full Plan",
@@ -471,13 +475,14 @@ const UI = {
     planBefore: `<b style="display:inline; margin-left:0.4rem">Before you begin</b><br/>If you've never had a bone-density (DEXA) scan, or you have any joint replacement, disc problem, osteopenia or osteoporosis, please get the all-clear from your doctor first.`,
     planWarmup: "Warm-up",
     planHome: "Between gym sessions, at home",
-    planHomeIntro: "Optional, on your days off. These two need no equipment at all and keep your hips and legs working between sessions.",
+    planHomeIntro: "Walking comes first. The two moves below are optional, need no equipment at all, and keep your hips and legs working between sessions.",
+    planWalk: `<b>Go for a walk</b>On your days off, walk at a pace where you can talk but not sing. Start with 10 minutes, or whatever feels easy, and add a little each week. Aim to build up to about <strong>150 minutes a week</strong>, such as 30 minutes on 5 days.`,
     planExercises: "The exercises",
     planTapAny: "Tap any exercise to see how to do it.",
     planCooldown: "Cool-down",
     planStronger: "Getting stronger over time",
-    planStrongerP1: "Every machine is <strong>1 light set, then 2 proper sets of 6 reps</strong>. Two good sets are plenty to get stronger, as long as the weight is challenging. That's what builds muscle and looks after your bones.",
-    planStrongerP1b: "Only add a little weight when you can finish both sets with good form, and it still feels like you had about 2 reps left in you. Most beginners guess low here, so if you get to the end of a set and could clearly have done 5 or 6 more, that's your sign to go up.",
+    planStrongerP1: "Every machine is <strong>1 light set, then 2 proper sets</strong>. Do <strong>6-8 reps</strong> on most machines, and a lighter <strong>8-10 reps</strong> on the shoulder press. Two good sets are plenty to get stronger, as long as the weight is challenging. That's what builds muscle and looks after your bones.",
+    planStrongerP1b: "Start at the lower number and build up. When you can do the <strong>top number on both sets</strong> with good form and about 2 reps left in you (3 on the shoulder press), add a little weight next time and go back to the lower number. If you could clearly have done 5 or 6 more, the weight is too light, so go up sooner.",
     planStrongerP2: "Go up in <strong>small steps</strong> (the smallest the machine allows). If your form gets messy during a set, that's your stopping point, never push through it.",
     planExtras: `<b>Two optional extras (ask first)</b>Once you've done the basic plan well for a couple of months, a slightly heavier block on the leg and chest press, and some gentle heel-drops for bone strength, can be added. These specifically need a doctor or physio's OK if there's any bone or joint concern, so please check before adding them.`,
 
@@ -1039,6 +1044,7 @@ function exerciseStep(ex, exIndex) {
     </section>
 
     <div class="breath">${icon.breath}<span>${ex.breath}</span></div>
+    ${progressCallout(ex)}
     ${ex.note ? `<div class="callout info" style="margin-top:1rem">${ex.note}</div>` : ``}`;
 }
 
@@ -1049,6 +1055,14 @@ function rampUpCallout(ex) {
   if (!ex.rampUp) return ``;
   return `
     <div class="callout info" style="margin-top:1.1rem">${icon.dumbbell}<b style="display:inline;margin-left:0.4rem">${T().rampUpTitle}</b><br/>${T().rampUpText}</div>`;
+}
+
+// Clear signal for going up: top of the rep range on both sets, then back to
+// the bottom of it with a little more weight. Machines only.
+function progressCallout(ex) {
+  if (!ex.repGoal) return ``;
+  return `
+    <div class="callout info" style="margin-top:1rem"><b>${T().progressTitle}</b>${T().progressText(ex.repGoal, ex.repStart)}</div>`;
 }
 
 function viewDone() {
@@ -1099,6 +1113,8 @@ function planAccItem(ex, num) {
           <div class="vital effort"><div class="vlabel">${T().howHardLabel}</div><div class="meter">${eff.bars}</div><div class="vsub">${eff.word}</div></div>
         </div>
         ${rampUpCallout(ex)}
+        ${progressCallout(ex)}
+        ${ex.repGoal && ex.note ? `<div class="callout info" style="margin-top:1rem">${ex.note}</div>` : ``}
         <section class="block setup"><div class="block-head">${T().setUp}</div><ol>${ex.setup.map((s) => `<li>${s}</li>`).join("")}</ol></section>
         <section class="block do"><div class="block-head">${icon.check} ${T().doThisHead}</div><ul>${ex.doThis.map((s) => `<li>${s}</li>`).join("")}</ul></section>
         <section class="block avoid"><div class="block-head">${icon.alert} ${T().avoidHead}</div><ul>${ex.avoid.map((s) => `<li>${s}</li>`).join("")}</ul></section>
@@ -1140,6 +1156,7 @@ function viewPlan() {
     ${homeAcc ? `
     <h2 class="section-title">${T().planHome}</h2>
     <p class="section-intro">${T().planHomeIntro}</p>
+    <div class="callout info">${T().planWalk}</div>
     <div class="acc">${homeAcc}</div>
     ` : ``}
 
